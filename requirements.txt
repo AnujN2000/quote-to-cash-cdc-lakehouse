@@ -1,0 +1,7 @@
+# Step 2 tooling. Deliberately small: a Postgres driver, a dataframe library, and the
+# Parquet engine. No Spark — 50k rows on a laptop does not need a distributed engine,
+# and pretending it does would be the exact over-engineering this project avoids.
+pandas==3.0.3
+pyarrow==25.0.0
+psycopg[binary]==3.3.4
+sqlalchemy==2.0.51
